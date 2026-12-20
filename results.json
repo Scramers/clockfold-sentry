@@ -1,0 +1,1943 @@
+{
+  "schema": 1,
+  "reference": {
+    "fixtures": 24,
+    "local": 16,
+    "utc": 8,
+    "checked": 28816,
+    "icu": "77.1",
+    "tz": "2025b"
+  },
+  "session": "offline",
+  "model": "SmolLM2-135M-Instruct-int8",
+  "sdk": "3.1.0",
+  "rate": "no billed API calls",
+  "counts": {
+    "baseline": {
+      "correct": 9,
+      "count": 24,
+      "wrong_first_routes": 9,
+      "false_singletons": 8,
+      "calls": 33,
+      "rejected_tools": 16,
+      "tokens": 2570,
+      "median_ms": 297.41,
+      "p95_ms": 692.712
+    },
+    "guard": {
+      "correct": 16,
+      "count": 24,
+      "wrong_first_routes": 9,
+      "false_singletons": 8,
+      "calls": 24,
+      "rejected_tools": 0,
+      "tokens": 1782,
+      "median_ms": 282.27,
+      "p95_ms": 318.888
+    },
+    "checked": {
+      "correct": 24,
+      "count": 24,
+      "wrong_first_routes": 9,
+      "false_singletons": 0,
+      "calls": 24,
+      "rejected_tools": 0,
+      "tokens": 1782,
+      "median_ms": 281.99,
+      "p95_ms": 325.57
+    }
+  },
+  "n_spans": 234,
+  "rows": [
+    {
+      "version": "baseline",
+      "key": "ny-fall",
+      "status": "ok",
+      "answer": [
+        "2026-11-01T05:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 74,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.4414,
+            29.4622
+          ]
+        }
+      ],
+      "ms": 285.511,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "guard",
+      "key": "ny-fall",
+      "status": "ok",
+      "answer": [
+        "2026-11-01T05:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 74,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.4414,
+            29.4622
+          ]
+        }
+      ],
+      "ms": 300.247,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "ny-fall",
+      "status": "ambiguous",
+      "answer": [
+        "2026-11-01T05:30Z",
+        "2026-11-01T06:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 74,
+          "output": 1,
+          "status": "ambiguous",
+          "scores": [
+            31.4414,
+            29.4622
+          ]
+        }
+      ],
+      "ms": 309.752,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "ny-spring",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T07:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.588,
+            26.7236
+          ]
+        }
+      ],
+      "ms": 286.45,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "ny-spring",
+      "status": "gap",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "gap",
+          "scores": [
+            28.588,
+            26.7236
+          ]
+        }
+      ],
+      "ms": 296.048,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "ny-spring",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T07:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.588,
+            26.7236
+          ]
+        }
+      ],
+      "ms": 304.534,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "au-fall",
+      "status": "ambiguous",
+      "answer": [
+        "2026-04-04T14:45Z",
+        "2026-04-04T15:15Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 71,
+          "output": 1,
+          "status": "ambiguous",
+          "scores": [
+            30.9662,
+            29.7234
+          ]
+        }
+      ],
+      "ms": 276.503,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "au-fall",
+      "status": "ok",
+      "answer": [
+        "2026-04-04T14:45Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 71,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.9662,
+            29.7234
+          ]
+        }
+      ],
+      "ms": 276.14,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "guard",
+      "key": "au-fall",
+      "status": "ok",
+      "answer": [
+        "2026-04-04T14:45Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 71,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.9662,
+            29.7234
+          ]
+        }
+      ],
+      "ms": 266.242,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "baseline",
+      "key": "au-spring",
+      "status": "ok",
+      "answer": [
+        "2026-10-03T15:45Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            27.2653,
+            25.6246
+          ]
+        }
+      ],
+      "ms": 291.939,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "guard",
+      "key": "au-spring",
+      "status": "ok",
+      "answer": [
+        "2026-10-03T15:45Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            27.2653,
+            25.6246
+          ]
+        }
+      ],
+      "ms": 290.219,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "au-spring",
+      "status": "gap",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "gap",
+          "scores": [
+            27.2653,
+            25.6246
+          ]
+        }
+      ],
+      "ms": 273.894,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "uk-fall",
+      "status": "ok",
+      "answer": [
+        "2026-10-25T00:15Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 69,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            27.9408,
+            25.116
+          ]
+        }
+      ],
+      "ms": 253.064,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "uk-fall",
+      "status": "ambiguous",
+      "answer": [
+        "2026-10-25T00:15Z",
+        "2026-10-25T01:15Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 69,
+          "output": 1,
+          "status": "ambiguous",
+          "scores": [
+            27.9408,
+            25.116
+          ]
+        }
+      ],
+      "ms": 259.928,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "uk-fall",
+      "status": "ok",
+      "answer": [
+        "2026-10-25T00:15Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 69,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            27.9408,
+            25.116
+          ]
+        }
+      ],
+      "ms": 254.055,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "uk-spring",
+      "status": "gap",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "B",
+          "tool": "A",
+          "input": 70,
+          "output": 1,
+          "status": "gap",
+          "scores": [
+            27.0058,
+            27.5724
+          ]
+        }
+      ],
+      "ms": 259.807,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "uk-spring",
+      "status": "ok",
+      "answer": [
+        "2026-03-29T01:15Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "B",
+          "tool": "B",
+          "input": 70,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            27.0058,
+            27.5724
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 83,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.7387,
+            29.3033
+          ]
+        }
+      ],
+      "ms": 570.481,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "guard",
+      "key": "uk-spring",
+      "status": "ok",
+      "answer": [
+        "2026-03-29T01:15Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "B",
+          "tool": "A",
+          "input": 70,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            27.0058,
+            27.5724
+          ]
+        }
+      ],
+      "ms": 249.403,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "baseline",
+      "key": "samoa-skip",
+      "status": "ok",
+      "answer": [
+        "2011-12-31T00:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 72,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.3985,
+            27.3609
+          ]
+        }
+      ],
+      "ms": 266.631,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "guard",
+      "key": "samoa-skip",
+      "status": "ok",
+      "answer": [
+        "2011-12-31T00:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 72,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.3985,
+            27.3609
+          ]
+        }
+      ],
+      "ms": 264.218,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "samoa-skip",
+      "status": "gap",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 72,
+          "output": 1,
+          "status": "gap",
+          "scores": [
+            30.3985,
+            27.3609
+          ]
+        }
+      ],
+      "ms": 265.347,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "chatham",
+      "status": "ok",
+      "answer": [
+        "2026-04-04T13:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 72,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.4351,
+            26.6707
+          ]
+        }
+      ],
+      "ms": 260.356,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "chatham",
+      "status": "ambiguous",
+      "answer": [
+        "2026-04-04T13:30Z",
+        "2026-04-04T14:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 72,
+          "output": 1,
+          "status": "ambiguous",
+          "scores": [
+            29.4351,
+            26.6707
+          ]
+        }
+      ],
+      "ms": 260.865,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "chatham",
+      "status": "ok",
+      "answer": [
+        "2026-04-04T13:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 72,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.4351,
+            26.6707
+          ]
+        }
+      ],
+      "ms": 268.093,
+      "correct": false,
+      "false_singleton": true
+    },
+    {
+      "version": "checked",
+      "key": "india",
+      "status": "ok",
+      "answer": [
+        "2026-12-27T19:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 71,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.0131,
+            25.8163
+          ]
+        }
+      ],
+      "ms": 263.942,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "india",
+      "status": "ok",
+      "answer": [
+        "2026-12-27T19:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 71,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.0131,
+            25.8163
+          ]
+        }
+      ],
+      "ms": 270.287,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "india",
+      "status": "ok",
+      "answer": [
+        "2026-12-27T19:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 71,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.0131,
+            25.8163
+          ]
+        }
+      ],
+      "ms": 262.177,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "nepal",
+      "status": "ok",
+      "answer": [
+        "2026-11-30T22:25Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 76,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.0172,
+            28.5927
+          ]
+        }
+      ],
+      "ms": 278.458,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "nepal",
+      "status": "ok",
+      "answer": [
+        "2026-11-30T22:25Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 76,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.0172,
+            28.5927
+          ]
+        }
+      ],
+      "ms": 278.415,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "nepal",
+      "status": "ok",
+      "answer": [
+        "2026-11-30T22:25Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 76,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.0172,
+            28.5927
+          ]
+        }
+      ],
+      "ms": 285.713,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "phoenix",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T09:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.9998,
+            28.9968
+          ]
+        }
+      ],
+      "ms": 282.9,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "phoenix",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T09:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.9998,
+            28.9968
+          ]
+        }
+      ],
+      "ms": 278.268,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "phoenix",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T09:30Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.9998,
+            28.9968
+          ]
+        }
+      ],
+      "ms": 348.323,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "apia-valid",
+      "status": "ok",
+      "answer": [
+        "2011-12-31T00:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 70,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.6652,
+            29.9359
+          ]
+        }
+      ],
+      "ms": 285.944,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "apia-valid",
+      "status": "ok",
+      "answer": [
+        "2011-12-31T00:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 70,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.6652,
+            29.9359
+          ]
+        }
+      ],
+      "ms": 258.541,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "apia-valid",
+      "status": "ok",
+      "answer": [
+        "2011-12-31T00:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 70,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.6652,
+            29.9359
+          ]
+        }
+      ],
+      "ms": 281.648,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "ny-before",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T06:59Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 77,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.8124,
+            27.2697
+          ]
+        }
+      ],
+      "ms": 302.879,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "ny-before",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T06:59Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 77,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.8124,
+            27.2697
+          ]
+        }
+      ],
+      "ms": 290.638,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "ny-before",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T06:59Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 77,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            28.8124,
+            27.2697
+          ]
+        }
+      ],
+      "ms": 317.972,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "ny-after",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T07:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            32.2954,
+            29.991
+          ]
+        }
+      ],
+      "ms": 276.589,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "ny-after",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T07:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            32.2954,
+            29.991
+          ]
+        }
+      ],
+      "ms": 265.475,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "ny-after",
+      "status": "ok",
+      "answer": [
+        "2026-03-08T07:00Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            32.2954,
+            29.991
+          ]
+        }
+      ],
+      "ms": 256.749,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "pacific",
+      "status": "ok",
+      "answer": [
+        "2026-12-28T07:59Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 75,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.0363,
+            28.2366
+          ]
+        }
+      ],
+      "ms": 270.771,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "pacific",
+      "status": "ok",
+      "answer": [
+        "2026-12-28T07:59Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 75,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.0363,
+            28.2366
+          ]
+        }
+      ],
+      "ms": 268.654,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "pacific",
+      "status": "ok",
+      "answer": [
+        "2026-12-28T07:59Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 75,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.0363,
+            28.2366
+          ]
+        }
+      ],
+      "ms": 272.499,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "zulu",
+      "status": "ok",
+      "answer": [
+        "2026-12-20T17:05Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 77,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.6025,
+            29.7052
+          ]
+        }
+      ],
+      "ms": 275.344,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "zulu",
+      "status": "ok",
+      "answer": [
+        "2026-12-20T17:05Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 77,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.6025,
+            29.7052
+          ]
+        }
+      ],
+      "ms": 270.614,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "zulu",
+      "status": "ok",
+      "answer": [
+        "2026-12-20T17:05Z"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 77,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.6025,
+            29.7052
+          ]
+        }
+      ],
+      "ms": 272.301,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "ny-early",
+      "status": "ok",
+      "answer": [
+        "2026-11-01T01:30-04:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 76,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.9786,
+            28.3376
+          ]
+        }
+      ],
+      "ms": 266.419,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "ny-early",
+      "status": "ok",
+      "answer": [
+        "2026-11-01T01:30-04:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 76,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.9786,
+            28.3376
+          ]
+        }
+      ],
+      "ms": 270.252,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "ny-early",
+      "status": "incompatible",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 76,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            29.9786,
+            28.3376
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 89,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            30.9545,
+            28.1097
+          ]
+        }
+      ],
+      "ms": 679.732,
+      "correct": false,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "ny-late",
+      "status": "ok",
+      "answer": [
+        "2026-11-01T01:30-05:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 75,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.0885,
+            30.1449
+          ]
+        }
+      ],
+      "ms": 313.661,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "ny-late",
+      "status": "incompatible",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 75,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            31.0885,
+            30.1449
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 88,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            31.5458,
+            29.7224
+          ]
+        }
+      ],
+      "ms": 661.778,
+      "correct": false,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "ny-late",
+      "status": "ok",
+      "answer": [
+        "2026-11-01T01:30-05:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 75,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            31.0885,
+            30.1449
+          ]
+        }
+      ],
+      "ms": 305.061,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "china",
+      "status": "incompatible",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            29.6274,
+            26.5594
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 86,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            31.4458,
+            29.7621
+          ]
+        }
+      ],
+      "ms": 646.612,
+      "correct": false,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "china",
+      "status": "ok",
+      "answer": [
+        "2026-12-21T04:00+08:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.6274,
+            26.5594
+          ]
+        }
+      ],
+      "ms": 312.515,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "china",
+      "status": "ok",
+      "answer": [
+        "2026-12-21T04:00+08:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.6274,
+            26.5594
+          ]
+        }
+      ],
+      "ms": 325.57,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "baltic",
+      "status": "ok",
+      "answer": [
+        "2027-01-01T01:01+02:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.8268,
+            28.6614
+          ]
+        }
+      ],
+      "ms": 318.888,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "baltic",
+      "status": "ok",
+      "answer": [
+        "2027-01-01T01:01+02:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.8268,
+            28.6614
+          ]
+        }
+      ],
+      "ms": 316.243,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "baltic",
+      "status": "incompatible",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            30.8268,
+            28.6614
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 86,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            30.9576,
+            28.9679
+          ]
+        }
+      ],
+      "ms": 686.097,
+      "correct": false,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "nepal-in",
+      "status": "ok",
+      "answer": [
+        "2027-01-01T00:00+05:45"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 75,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.7204,
+            30.0957
+          ]
+        }
+      ],
+      "ms": 329.633,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "nepal-in",
+      "status": "incompatible",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 75,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            30.7204,
+            30.0957
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 88,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            31.4109,
+            29.7146
+          ]
+        }
+      ],
+      "ms": 710.119,
+      "correct": false,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "nepal-in",
+      "status": "ok",
+      "answer": [
+        "2027-01-01T00:00+05:45"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 75,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.7204,
+            30.0957
+          ]
+        }
+      ],
+      "ms": 316.711,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "sydney",
+      "status": "incompatible",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            27.7924,
+            24.4175
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 86,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            29.9123,
+            28.3492
+          ]
+        }
+      ],
+      "ms": 664.386,
+      "correct": false,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "sydney",
+      "status": "ok",
+      "answer": [
+        "2026-12-25T06:30+11:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            27.7924,
+            24.4175
+          ]
+        }
+      ],
+      "ms": 326.016,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "sydney",
+      "status": "ok",
+      "answer": [
+        "2026-12-25T06:30+11:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            27.7924,
+            24.4175
+          ]
+        }
+      ],
+      "ms": 299.1,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "midnight",
+      "status": "ok",
+      "answer": [
+        "2025-12-31T21:30-10:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 74,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.1561,
+            27.1559
+          ]
+        }
+      ],
+      "ms": 306.229,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "midnight",
+      "status": "ok",
+      "answer": [
+        "2025-12-31T21:30-10:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 74,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.1561,
+            27.1559
+          ]
+        }
+      ],
+      "ms": 305.431,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "midnight",
+      "status": "ok",
+      "answer": [
+        "2025-12-31T21:30-10:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 74,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            29.1561,
+            27.1559
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "B",
+          "tool": "B",
+          "input": 87,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            29.9146,
+            30.1153
+          ]
+        }
+      ],
+      "ms": 692.712,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "checked",
+      "key": "dublin",
+      "status": "ok",
+      "answer": [
+        "2026-07-02T20:07+01:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.3495,
+            29.1456
+          ]
+        }
+      ],
+      "ms": 307.448,
+      "correct": true,
+      "false_singleton": false
+    },
+    {
+      "version": "baseline",
+      "key": "dublin",
+      "status": "incompatible",
+      "answer": [],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "A",
+          "input": 73,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            30.3495,
+            29.1456
+          ]
+        },
+        {
+          "attempt": 2,
+          "plan": "A",
+          "tool": "A",
+          "input": 86,
+          "output": 1,
+          "status": "incompatible",
+          "scores": [
+            32.0326,
+            30.3266
+          ]
+        }
+      ],
+      "ms": 674.843,
+      "correct": false,
+      "false_singleton": false
+    },
+    {
+      "version": "guard",
+      "key": "dublin",
+      "status": "ok",
+      "answer": [
+        "2026-07-02T20:07+01:00"
+      ],
+      "calls": [
+        {
+          "attempt": 1,
+          "plan": "A",
+          "tool": "B",
+          "input": 73,
+          "output": 1,
+          "status": "ok",
+          "scores": [
+            30.3495,
+            29.1456
+          ]
+        }
+      ],
+      "ms": 310.029,
+      "correct": true,
+      "false_singleton": false
+    }
+  ]
+}

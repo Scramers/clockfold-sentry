@@ -1,0 +1,7 @@
+{
+  "name": "clockfold-sentry",
+  "private": true,
+  "dependencies": {
+    "onnxruntime-web": "1.23.2"
+  }
+}
